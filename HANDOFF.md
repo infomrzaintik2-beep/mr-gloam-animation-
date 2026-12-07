@@ -27,3 +27,16 @@ topic + script -> voice (ElevenLabs key `ELEVENLABS_API_KEY`, own recording, or 
 
 ## Status
 See STATUS.md.
+
+## Style
+Read STYLE.md. It is locked.
+
+## Team relay (several Claude sessions finish one video, one at a time)
+1. Start: `git pull`, read HANDOFF.md, STYLE.md, STATUS.md.
+2. Each episode lives in `studio/src/episodes/<slug>/`. Save the user's topic and voiceover script there
+   word for word (`script.md`) and push before any other work. Do not rewrite the script unless asked.
+3. Keep the shot list in `studio/src/episodes/<slug>/shots.md` with a status per shot (todo / drawn / animated).
+4. One shot = one file where possible. After EACH shot: type-check, update shots.md and STATUS.md, commit, push.
+   Never leave work uncommitted; the limit can hit at any moment.
+5. STATUS.md always ends with the single next action.
+6. Do not redo finished shots unless the user asks.

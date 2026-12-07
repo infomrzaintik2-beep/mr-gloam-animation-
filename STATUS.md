@@ -14,3 +14,6 @@
 ## Note
 The user's rar also held earlier work (a "no-sleep" script, voiceover mp3 and words.json, two studio folders).
 Not pushed because the repo is public. Ask for the rar if that episode is needed.
+
+## Next action
+Waiting for the user to send the topic and voiceover script.
