@@ -55,53 +55,53 @@ Regenerate (keeps statuses): `python3 tools/make_shots.py`.
 - S038 | 59.33-60.63 | drawn | "Jensen Huang's spy trap." | same scene, new angle: medium of the same beat
 
 ## P06 (CHIPS) 61.2s-73.8s
-- S039 | 61.17-63.00 | todo | "To understand why this matters," | Hologram-style white line-art Nvidia-like chip rotating (reuse hologram kit). TEXT: "What does Nvidia sell?"
-- S040 | 63.00-64.88 | todo | "you need to know what Nvidia sells." | same scene, new angle: close-up of the same beat
-- S041 | 65.23-67.02 | todo | "Every major AI system runs" | Grid of AI server racks lighting up one by one
-- S042 | 67.02-68.22 | todo | "on advanced chips, and" | same scene, new angle: insert/detail of the same beat
-- S043 | 68.22-70.20 | todo | "the best ones come from Nvidia." | Podium: three chips, Nvidia-green one on top
-- S044 | 70.59-71.83 | todo | "If AI is a war," | Battlefield map flat-vector, chips as crates
-- S045 | 71.83-73.05 | todo | "Nvidia is the" | same scene, new angle: low angle of the same beat
-- S046 | 73.05-73.78 | todo | "arms dealer." | Jensen as a stall seller with a crate of chips, flat comic beat
+- S039 | 61.17-63.00 | drawn | "To understand why this matters," | Hologram-style white line-art Nvidia-like chip rotating (reuse hologram kit). TEXT: "What does Nvidia sell?"
+- S040 | 63.00-64.88 | drawn | "you need to know what Nvidia sells." | same scene, new angle: close-up of the same beat
+- S041 | 65.23-67.02 | drawn | "Every major AI system runs" | Grid of AI server racks lighting up one by one
+- S042 | 67.02-68.22 | drawn | "on advanced chips, and" | same scene, new angle: insert/detail of the same beat
+- S043 | 68.22-70.20 | drawn | "the best ones come from Nvidia." | Podium: three chips, Nvidia-green one on top
+- S044 | 70.59-71.83 | drawn | "If AI is a war," | Battlefield map flat-vector, chips as crates
+- S045 | 71.83-73.05 | drawn | "Nvidia is the" | same scene, new angle: low angle of the same beat
+- S046 | 73.05-73.78 | drawn | "arms dealer." | Jensen as a stall seller with a crate of chips, flat comic beat
 
 ## P07 (MAP) 74.2s-93.5s
-- S047 | 74.24-76.51 | todo | "Washington sees this as a race with China." | Flat map USA vs China, race track drawn between them. TEXT: "AI race"
-- S048 | 76.92-78.33 | todo | "President Trump has put" | Podium with generic flat-vector president figure (no face detail). TEXT: "Trump: whoever wins AI wins" (attributed)
-- S049 | 78.33-79.36 | todo | "it bluntly:" | same scene, new angle: over-shoulder of the same beat
-- S050 | 79.36-80.75 | todo | "whoever wins AI wins." | same scene, new angle: push-in of the same beat
-- S051 | 81.15-82.23 | todo | "If China pulls ahead," | Race track: China runner jumps ahead, military + camera icons pop
-- S052 | 82.23-83.49 | todo | "its military and" | same scene, new angle: reaction of the same beat
-- S053 | 83.49-84.90 | todo | "surveillance systems get a" | same scene, new angle: wide of the same beat
-- S054 | 84.90-86.39 | todo | "massive boost. So in" | same scene, new angle: medium of the same beat
-- S055 | 86.39-87.75 | todo | "October 2022," | Calendar page "Oct 2022", Commerce Department building flat-vector
-- S056 | 87.75-89.38 | todo | "the Commerce Department" | same scene, new angle: close-up of the same beat
-- S057 | 89.38-89.99 | todo | "imposed" | same scene, new angle: insert/detail of the same beat
-- S058 | 89.99-91.00 | todo | "export controls," | Stamp "EXPORT CONTROLS" slams onto a chip crate; red barrier across the map
-- S059 | 91.00-92.86 | todo | "blocking Nvidia's most advanced chips" | same scene, new angle: low angle of the same beat
-- S060 | 92.86-93.49 | todo | "from China." | same scene, new angle: over-shoulder of the same beat
+- S047 | 74.24-76.51 | drawn | "Washington sees this as a race with China." | Flat map USA vs China, race track drawn between them. TEXT: "AI race"
+- S048 | 76.92-78.33 | drawn | "President Trump has put" | Podium with generic flat-vector president figure (no face detail). TEXT: "Trump: whoever wins AI wins" (attributed)
+- S049 | 78.33-79.36 | drawn | "it bluntly:" | same scene, new angle: over-shoulder of the same beat
+- S050 | 79.36-80.75 | drawn | "whoever wins AI wins." | same scene, new angle: push-in of the same beat
+- S051 | 81.15-82.23 | drawn | "If China pulls ahead," | Race track: China runner jumps ahead, military + camera icons pop
+- S052 | 82.23-83.49 | drawn | "its military and" | same scene, new angle: reaction of the same beat
+- S053 | 83.49-84.90 | drawn | "surveillance systems get a" | same scene, new angle: wide of the same beat
+- S054 | 84.90-86.39 | drawn | "massive boost. So in" | same scene, new angle: medium of the same beat
+- S055 | 86.39-87.75 | drawn | "October 2022," | Calendar page "Oct 2022", Commerce Department building flat-vector
+- S056 | 87.75-89.38 | drawn | "the Commerce Department" | same scene, new angle: close-up of the same beat
+- S057 | 89.38-89.99 | drawn | "imposed" | same scene, new angle: insert/detail of the same beat
+- S058 | 89.99-91.00 | drawn | "export controls," | Stamp "EXPORT CONTROLS" slams onto a chip crate; red barrier across the map
+- S059 | 91.00-92.86 | drawn | "blocking Nvidia's most advanced chips" | same scene, new angle: low angle of the same beat
+- S060 | 92.86-93.49 | drawn | "from China." | same scene, new angle: over-shoulder of the same beat
 
 ## P08 (MONEY) 93.9s-102.6s
-- S061 | 93.89-94.94 | todo | "Meanwhile, Google," | Four big tech tower silhouettes (Google, Amazon, Microsoft, Meta as generic coloured blocks with names as text)
-- S062 | 94.94-95.77 | todo | "Amazon," | same scene, new angle: push-in of the same beat
-- S063 | 95.77-98.04 | todo | "Microsoft, and Meta are pouring" | same scene, new angle: reaction of the same beat
-- S064 | 98.04-99.75 | todo | "hundreds of billions of dollars" | Money rain falling into a funnel
-- S065 | 99.75-101.47 | todo | "into AI, and much of it" | same scene, new angle: wide of the same beat
-- S066 | 101.47-102.55 | todo | "lands at Nvidia's door." | Funnel pours onto the Nvidia building; counter ticks up
+- S061 | 93.89-94.94 | drawn | "Meanwhile, Google," | Four big tech tower silhouettes (Google, Amazon, Microsoft, Meta as generic coloured blocks with names as text)
+- S062 | 94.94-95.77 | drawn | "Amazon," | same scene, new angle: push-in of the same beat
+- S063 | 95.77-98.04 | drawn | "Microsoft, and Meta are pouring" | same scene, new angle: reaction of the same beat
+- S064 | 98.04-99.75 | drawn | "hundreds of billions of dollars" | Money rain falling into a funnel
+- S065 | 99.75-101.47 | drawn | "into AI, and much of it" | same scene, new angle: wide of the same beat
+- S066 | 101.47-102.55 | drawn | "lands at Nvidia's door." | Funnel pours onto the Nvidia building; counter ticks up
 
 ## P09 (MAP) 102.9s-112.2s
-- S067 | 102.91-104.87 | todo | "That creates an obvious problem." | Hand with a "?" reaching for chips behind glass labelled "No export"
-- S068 | 105.26-107.44 | todo | "China wants the chips. China" | China silhouette with hungry-eyes icon
-- S069 | 107.44-108.72 | todo | "can't legally buy them." | Red lock on the chip crate
-- S070 | 109.11-110.30 | todo | "Which means there's a giant" | same scene, new angle: medium of the same beat
-- S071 | 110.30-111.44 | todo | "incentive to find" | same scene, new angle: close-up of the same beat
-- S072 | 111.44-112.21 | todo | "another way." | Dotted path sneaking around the lock, magnifier icon
+- S067 | 102.91-104.87 | drawn | "That creates an obvious problem." | Hand with a "?" reaching for chips behind glass labelled "No export"
+- S068 | 105.26-107.44 | drawn | "China wants the chips. China" | China silhouette with hungry-eyes icon
+- S069 | 107.44-108.72 | drawn | "can't legally buy them." | Red lock on the chip crate
+- S070 | 109.11-110.30 | drawn | "Which means there's a giant" | same scene, new angle: medium of the same beat
+- S071 | 110.30-111.44 | drawn | "incentive to find" | same scene, new angle: close-up of the same beat
+- S072 | 111.44-112.21 | drawn | "another way." | Dotted path sneaking around the lock, magnifier icon
 
 ## P10 (OFFICE) 112.7s-119.5s
-- S073 | 112.67-114.00 | todo | "Enter Alice Huang." | Spotlight on an empty chair, name card appears: "Alice Huang"
-- S074 | 114.44-115.50 | todo | "No relation to Jensen," | Split screen: Jensen card and Alice card with "=/=" sign. TEXT: "No relation"
-- S075 | 115.50-117.28 | todo | "by the way. Same last name," | same scene, new angle: insert/detail of the same beat
-- S076 | 117.28-118.30 | todo | "total coincidence," | Two identical name tags "HUANG" with a shrug icon
-- S077 | 118.30-119.55 | todo | "as far as anyone knows." | same scene, new angle: low angle of the same beat
+- S073 | 112.67-114.00 | drawn | "Enter Alice Huang." | Spotlight on an empty chair, name card appears: "Alice Huang"
+- S074 | 114.44-115.50 | drawn | "No relation to Jensen," | Split screen: Jensen card and Alice card with "=/=" sign. TEXT: "No relation"
+- S075 | 115.50-117.28 | drawn | "by the way. Same last name," | same scene, new angle: insert/detail of the same beat
+- S076 | 117.28-118.30 | drawn | "total coincidence," | Two identical name tags "HUANG" with a shrug icon
+- S077 | 118.30-119.55 | drawn | "as far as anyone knows." | same scene, new angle: low angle of the same beat
 
 ## P11 (OFFICE) 120.0s-147.0s
 - S078 | 119.95-121.80 | todo | "On paper, her career history is" | Résumé page flat-vector with Alice avatar (neutral). TEXT: "Her career, per Washington Post"

@@ -52,5 +52,9 @@ Not pushed because the repo is public. Ask for the rar if that episode is needed
 
 - S019-S038 drawn (`shots/P04.tsx`; `renders/board_P04_v1.jpg`). P04 + P05 done. Polish later: Capitol shots (Jensen overlaps columns).
 
+- S039-S077 drawn with the NEW data-driven system (P06-P10): `shots/lib.tsx` (icons/stage), `shots/auto.tsx` (scene -> shot, auto camera variants for "same scene, new angle"), `shots/scenes_a.tsx` (scene defs), registered in `shots/scenes_index.ts`. Boards: `renders/board_P06_v1_*.jpg`.
+- HOW TO ADD SHOTS: add a scene `S###: W(World, caption, sub)` for each NON-variant shot in a new `scenes_b.tsx`, spread it into `SCENES` in `scenes_index.ts`, update `HAND` set size in `shots/index.ts` only for hand-drawn ones (S001-S038). Variants ("same scene, new angle") are automatic.
+- Polish later: S051 race figures small; S066 label overlap.
+
 ## Next action
-Draw P06 (CHIPS, S039-S046) and P07 (MAP, S047-S060) in `shots/P06.tsx`; register in `shots/index.ts`. Do not ask the user for permission (HANDOFF rule). Push after each batch.
+Write `scenes_b.tsx` for P11 onward (S078-...): read shots.md notes, one scene per non-variant shot. Do not ask the user for permission (HANDOFF rule). Push after each batch.
