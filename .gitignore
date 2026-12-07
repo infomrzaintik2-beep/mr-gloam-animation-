@@ -1,0 +1,5 @@
+node_modules/
+studio/out/
+.env
+*.rar
+__pycache__/

@@ -1,0 +1,1 @@
+- Setup pushed. Next: demo v2 (lifter, speed lines, impact frame, hologram).
