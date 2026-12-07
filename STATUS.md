@@ -50,5 +50,7 @@ Not pushed because the repo is public. Ask for the rar if that episode is needed
 
 - S010-S018 drawn (`shots/P02.tsx`; `renders/board_P02_v1.jpg`). P02 + P03 done. Known polish later: S018 glass not attached to hand.
 
+- S019-S038 drawn (`shots/P04.tsx`; `renders/board_P04_v1.jpg`). P04 + P05 done. Polish later: Capitol shots (Jensen overlaps columns).
+
 ## Next action
-Draw P04 (S019-S023) then P05... in `shots/P03.tsx` etc. Do not ask the user for permission (HANDOFF rule). Push after each batch.
+Draw P06 (CHIPS, S039-S046) and P07 (MAP, S047-S060) in `shots/P06.tsx`; register in `shots/index.ts`. Do not ask the user for permission (HANDOFF rule). Push after each batch.

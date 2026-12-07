@@ -31,28 +31,28 @@ Regenerate (keeps statuses): `python3 tools/make_shots.py`.
 - S018 | 29.45-31.52 | drawn | "takes a shot of whiskey with the group." | Close-up: shot glass raised, clink, he drinks. Group cheers
 
 ## P04 (BAR) 31.9s-40.7s
-- S019 | 31.93-33.94 | todo | "Everyone laughed it off as a fun story." | Group laughing, glasses clinking, warm bar light
-- S020 | 34.35-36.31 | todo | "They had no idea they were watching the" | Slow push-in on the laughing group, light starts to dim
-- S021 | 36.31-38.07 | todo | "opening scene of one of the" | Film-clapper icon "Scene 1" flashes over the table
-- S022 | 38.07-39.63 | todo | "strangest scandals in American" | Headline wall flicker: blank newspaper front pages with "SCANDAL" stamp (no real outlet names)
-- S023 | 39.63-40.66 | todo | "business history." | same scene, new angle: wide of the same beat
+- S019 | 31.93-33.94 | drawn | "Everyone laughed it off as a fun story." | Group laughing, glasses clinking, warm bar light
+- S020 | 34.35-36.31 | drawn | "They had no idea they were watching the" | Slow push-in on the laughing group, light starts to dim
+- S021 | 36.31-38.07 | drawn | "opening scene of one of the" | Film-clapper icon "Scene 1" flashes over the table
+- S022 | 38.07-39.63 | drawn | "strangest scandals in American" | Headline wall flicker: blank newspaper front pages with "SCANDAL" stamp (no real outlet names)
+- S023 | 39.63-40.66 | drawn | "business history." | same scene, new angle: wide of the same beat
 
 ## P05 (BAR) 41.0s-60.6s
-- S024 | 41.05-41.75 | todo | "Because U.S." | Back to Alice silhouette at the table, then dark red tint. TEXT: "U.S. officials say"
-- S025 | 41.75-43.18 | todo | "officials now say that woman" | same scene, new angle: medium of the same beat
-- S026 | 43.18-44.97 | todo | "may have been working for Chinese" | Chinese-intelligence icon (generic red star + eye, no real emblem). TEXT: "reportedly"
-- S027 | 44.97-45.83 | todo | "intelligence." | same scene, new angle: close-up of the same beat
-- S028 | 46.23-47.67 | todo | "Jensen would admit to an" | Quick-fire icon sequence: heart cracked, resignation letter, door out, door back in
-- S029 | 47.67-48.69 | todo | "affair, resign," | same scene, new angle: insert/detail of the same beat
-- S030 | 48.69-49.67 | todo | "get hired back," | same scene, new angle: low angle of the same beat
-- S031 | 49.67-50.30 | todo | "and then" | same scene, new angle: over-shoulder of the same beat
-- S032 | 50.30-51.75 | todo | "sit in front of Congress and" | Capitol dome flat-vector, Jensen at witness table
-- S033 | 51.75-52.74 | todo | "publicly admit," | same scene, new angle: push-in of the same beat
-- S034 | 52.74-53.78 | todo | "for the first time," | same scene, new angle: reaction of the same beat
-- S035 | 53.78-55.41 | todo | "that Nvidia chips are being" | same scene, new angle: wide of the same beat
-- S036 | 55.41-57.53 | todo | "smuggled into China. This is" | Chip boxes on a conveyor crossing a border line toward a red map
-- S037 | 57.53-59.33 | todo | "the entire story of" | Title card: "THE ENTIRE STORY OF JENSEN HUANG'S SPY TRAP" on bright flat background
-- S038 | 59.33-60.63 | todo | "Jensen Huang's spy trap." | same scene, new angle: medium of the same beat
+- S024 | 41.05-41.75 | drawn | "Because U.S." | Back to Alice silhouette at the table, then dark red tint. TEXT: "U.S. officials say"
+- S025 | 41.75-43.18 | drawn | "officials now say that woman" | same scene, new angle: medium of the same beat
+- S026 | 43.18-44.97 | drawn | "may have been working for Chinese" | Chinese-intelligence icon (generic red star + eye, no real emblem). TEXT: "reportedly"
+- S027 | 44.97-45.83 | drawn | "intelligence." | same scene, new angle: close-up of the same beat
+- S028 | 46.23-47.67 | drawn | "Jensen would admit to an" | Quick-fire icon sequence: heart cracked, resignation letter, door out, door back in
+- S029 | 47.67-48.69 | drawn | "affair, resign," | same scene, new angle: insert/detail of the same beat
+- S030 | 48.69-49.67 | drawn | "get hired back," | same scene, new angle: low angle of the same beat
+- S031 | 49.67-50.30 | drawn | "and then" | same scene, new angle: over-shoulder of the same beat
+- S032 | 50.30-51.75 | drawn | "sit in front of Congress and" | Capitol dome flat-vector, Jensen at witness table
+- S033 | 51.75-52.74 | drawn | "publicly admit," | same scene, new angle: push-in of the same beat
+- S034 | 52.74-53.78 | drawn | "for the first time," | same scene, new angle: reaction of the same beat
+- S035 | 53.78-55.41 | drawn | "that Nvidia chips are being" | same scene, new angle: wide of the same beat
+- S036 | 55.41-57.53 | drawn | "smuggled into China. This is" | Chip boxes on a conveyor crossing a border line toward a red map
+- S037 | 57.53-59.33 | drawn | "the entire story of" | Title card: "THE ENTIRE STORY OF JENSEN HUANG'S SPY TRAP" on bright flat background
+- S038 | 59.33-60.63 | drawn | "Jensen Huang's spy trap." | same scene, new angle: medium of the same beat
 
 ## P06 (CHIPS) 61.2s-73.8s
 - S039 | 61.17-63.00 | todo | "To understand why this matters," | Hologram-style white line-art Nvidia-like chip rotating (reuse hologram kit). TEXT: "What does Nvidia sell?"
