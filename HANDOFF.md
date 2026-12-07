@@ -3,10 +3,13 @@
 Owner (and his brother) write Roman Urdu: reply in Roman Urdu.
 
 ## Rules
+- **USER ORDER (8 Dec 2026, highest priority): NEVER ask the user for permission or "is this OK?".** He already gave all
+  details. Just work, make the call yourself, commit and push to `main` after every step. Show stills/results by
+  sending them, but do NOT wait for approval before continuing. Ask only if something is truly missing (e.g. a file).
 - Commit and push to this repo after EVERY step (session limits hit without warning).
 - This repo is PUBLIC: never commit tokens, API keys, the sample video, or private voiceovers.
 - Original characters only. Every number in a script must be sourced.
-- Show stills to the user before long renders. Deliver files via /mnt/user-data/outputs.
+- Send stills to the user as you go (no waiting for approval). Deliver files via /mnt/user-data/outputs.
 
 ## Goal
 Videos in the style of the user's sample `pro_final_navidia.mp4` (25 s, see `reference/sample_contact_sheet.jpg`):
