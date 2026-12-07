@@ -32,5 +32,14 @@ Not pushed because the repo is public. Ask for the rar if that episode is needed
 - `studio/src/episodes/jensen-spy-trap/shots.md` written: see file for count, one line per shot with status (todo/drawn/animated).
   Made by `tools/make_shots.py` (visual plan inside; re-run keeps statuses). Edit visuals there or directly in shots.md.
 
+## Cast (7 Dec 2026)
+- `LOOKS.jensen` + `guestA-E` exist in `studio/src/engine/rig.tsx`; cast sheet `renders/jensen_cast_v1.png` (composition `JensenCast`).
+
+## Episode composition (8 Dec 2026)
+- `tools/make_timeline.py` builds `studio/src/episodes/jensen-spy-trap/timeline.json` from shots.md (398 shots, 18637 frames, voice.mp3).
+- Composition `JensenSpyTrap` (+ `JensenSpyTrapBoard`) is registered; every `todo` shot shows a placeholder card (id, narration, visual note).
+- Finished shots go in `studio/src/episodes/jensen-spy-trap/shots/S###.tsx` and are registered in `shots/index.ts` (DRAWN map).
+- Push uses a token only via `git -c http.extraheader=...`; the token is never stored in the repo or remote URL.
+
 ## Next action
-Build the episode composition + Jensen character (`studio/src/jensen/`, same rig/kit as Bruno/pip, see STYLE.md), then shot S001 (set BAR). Push after every shot.
+Build the BAR set (`studio/src/jensen/BarSet.tsx`) and shot S001, check a still, then S002...
