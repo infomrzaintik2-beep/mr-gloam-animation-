@@ -28,5 +28,9 @@ Not pushed because the repo is public. Ask for the rar if that episode is needed
   (no Whisper available: HF blocked). Sentence starts/ends are tight (~0.1-0.2 s); words inside a sentence are estimates
   by syllable weight. Cuts should land on sentence/pause starts where possible. Voice is NOT tightened (voice.mp3 used as is, 621.24 s).
 
+## Shot list (7 Dec 2026)
+- `studio/src/episodes/jensen-spy-trap/shots.md` written: see file for count, one line per shot with status (todo/drawn/animated).
+  Made by `tools/make_shots.py` (visual plan inside; re-run keeps statuses). Edit visuals there or directly in shots.md.
+
 ## Next action
-Write `studio/src/episodes/jensen-spy-trap/shots.md` (about 1 shot per 1-2 s, status per shot, using words.json times), push, start shot 1.
+Build the episode composition + Jensen character (`studio/src/jensen/`, same rig/kit as Bruno/pip, see STYLE.md), then shot S001 (set BAR). Push after every shot.
