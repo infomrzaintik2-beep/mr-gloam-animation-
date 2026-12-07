@@ -3,13 +3,13 @@ import { ShotProps, camT, kf, FONT, rnd } from '../../../engine';
 import { BarBack, BarDefs, BarTable, BarGuests, INK } from '../../../jensen/BarSet';
 
 // P01 (BAR), S002-S009: all in the same bar set, different cameras. Alice = guestB (index 1), neutral face, no likeness.
-const Scene: React.FC<{ t: number; cam: string; over?: (i: number) => any; blur?: boolean }> = ({ t, cam, over, blur }) => (
+export const Scene: React.FC<{ t: number; cam: string; over?: (i: number) => any; blur?: boolean }> = ({ t, cam, over, blur }) => (
   <g transform={cam}>
     <g filter={blur ? 'url(#blur6)' : undefined}><BarBack t={t} /></g>
     <BarGuests t={t} over={over} /><BarTable />
   </g>
 );
-const Card: React.FC<{ x: number; y: number; w: number; text: string; a?: number }> = ({ x, y, w, text, a = 1 }) => (
+export const Card: React.FC<{ x: number; y: number; w: number; text: string; a?: number }> = ({ x, y, w, text, a = 1 }) => (
   <g opacity={a}><rect x={x} y={y} width={w} height={110} rx={20} fill="#F4EBD8" stroke={INK} strokeWidth={6} />
     <text x={x + 36} y={y + 74} fontFamily={FONT.title} fontWeight={800} fontSize={60} fill={INK}>{text}</text></g>
 );

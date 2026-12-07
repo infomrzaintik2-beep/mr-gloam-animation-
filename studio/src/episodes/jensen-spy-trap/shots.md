@@ -18,17 +18,17 @@ Regenerate (keeps statuses): `python3 tools/make_shots.py`.
 - S009 | 13.82-15.50 | drawn | "walk through that door, right now." | Bar door, still closed, warm light at the edge. Push-in. Jensen is NOT shown yet
 
 ## P02 (BAR) 16.0s-26.2s
-- S010 | 16.00-17.10 | todo | "Nobody believes her." | Reaction shots: the group shaking heads, smirks, one laughs
-- S011 | 17.47-19.68 | todo | "Jensen is the founder and CEO of Nvidia," | Jensen portrait card (flat-vector, leather jacket) with Nvidia logo-like green eye mark (original, not the real logo). TEXT: "Jensen Huang, founder & CEO, Nvidia"
-- S012 | 19.68-21.47 | todo | "one of the richest people" | Pile of gold coins/skyline of towers icon behind him, quick count-up bar
-- S013 | 21.47-22.27 | todo | "on the planet." | same scene, new angle: push-in of the same beat
-- S014 | 22.65-24.29 | todo | "He is not showing up at a bar at" | Clock at midnight, empty bar door, tiny dare speech bubble crossed out
-- S015 | 24.29-26.18 | todo | "midnight because someone dared him to." | same scene, new angle: reaction of the same beat
+- S010 | 16.00-17.10 | drawn | "Nobody believes her." | Reaction shots: the group shaking heads, smirks, one laughs
+- S011 | 17.47-19.68 | drawn | "Jensen is the founder and CEO of Nvidia," | Jensen portrait card (flat-vector, leather jacket) with Nvidia logo-like green eye mark (original, not the real logo). TEXT: "Jensen Huang, founder & CEO, Nvidia"
+- S012 | 19.68-21.47 | drawn | "one of the richest people" | Pile of gold coins/skyline of towers icon behind him, quick count-up bar
+- S013 | 21.47-22.27 | drawn | "on the planet." | same scene, new angle: push-in of the same beat
+- S014 | 22.65-24.29 | drawn | "He is not showing up at a bar at" | Clock at midnight, empty bar door, tiny dare speech bubble crossed out
+- S015 | 24.29-26.18 | drawn | "midnight because someone dared him to." | same scene, new angle: reaction of the same beat
 
 ## P03 (BAR) 26.6s-31.5s
-- S016 | 26.62-28.71 | todo | "But a short while later, he walks in," | Door opens, light spills in, Jensen steps in (full character reveal, friendly wave)
-- S017 | 28.71-29.45 | todo | "sits down, and" | Medium: he pulls a chair and sits among the group
-- S018 | 29.45-31.52 | todo | "takes a shot of whiskey with the group." | Close-up: shot glass raised, clink, he drinks. Group cheers
+- S016 | 26.62-28.71 | drawn | "But a short while later, he walks in," | Door opens, light spills in, Jensen steps in (full character reveal, friendly wave)
+- S017 | 28.71-29.45 | drawn | "sits down, and" | Medium: he pulls a chair and sits among the group
+- S018 | 29.45-31.52 | drawn | "takes a shot of whiskey with the group." | Close-up: shot glass raised, clink, he drinks. Group cheers
 
 ## P04 (BAR) 31.9s-40.7s
 - S019 | 31.93-33.94 | todo | "Everyone laughed it off as a fun story." | Group laughing, glasses clinking, warm bar light

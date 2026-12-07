@@ -48,5 +48,7 @@ Not pushed because the repo is public. Ask for the rar if that episode is needed
 - S002-S009 drawn (`studio/src/episodes/jensen-spy-trap/shots/P01.tsx`, same BAR set, new cameras; `renders/board_P01_v1.jpg`). Paragraph P01 (S001-S009) done. Alice = guestB, neutral face.
 - Board render: `npx remotion render src/index.ts JensenSpyTrapBoard out/b --sequence --image-format=jpeg --frames=0-8 ...`
 
+- S010-S018 drawn (`shots/P02.tsx`; `renders/board_P02_v1.jpg`). P02 + P03 done. Known polish later: S018 glass not attached to hand.
+
 ## Next action
-Draw P02 (S010-S015): reaction shots, Jensen portrait card (S011), coins/towers (S012), clock + empty door (S014). Then P03 (Jensen enters, S016). Push after every paragraph or shot. Do not ask the user for permission (HANDOFF rule).
+Draw P04 (S019-S023) then P05... in `shots/P03.tsx` etc. Do not ask the user for permission (HANDOFF rule). Push after each batch.
