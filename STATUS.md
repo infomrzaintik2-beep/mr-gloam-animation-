@@ -23,5 +23,10 @@
 The user's rar also held earlier work (a "no-sleep" script, voiceover mp3 and words.json, two studio folders).
 Not pushed because the repo is public. Ask for the rar if that episode is needed.
 
+## Word timings (7 Dec 2026)
+- `studio/src/episodes/jensen-spy-trap/words.json` done (1643 words). Made offline by `tools/align_words.py <slug>`
+  (no Whisper available: HF blocked). Sentence starts/ends are tight (~0.1-0.2 s); words inside a sentence are estimates
+  by syllable weight. Cuts should land on sentence/pause starts where possible. Voice is NOT tightened (voice.mp3 used as is, 621.24 s).
+
 ## Next action
-Get word timings for `voice.mp3` (words.json), then write `studio/src/episodes/jensen-spy-trap/shots.md` (about 1 shot per 1-2 s, status per shot), push, start shot 1.
+Write `studio/src/episodes/jensen-spy-trap/shots.md` (about 1 shot per 1-2 s, status per shot, using words.json times), push, start shot 1.
