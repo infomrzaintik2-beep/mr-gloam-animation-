@@ -5,14 +5,18 @@ import { Hero, basePose, Pose, LOOKS, CastName, Skyline, rnd, FONT } from '../en
 // navy outline #1B2547, flat colour, warm interior light, cool night outside. World 1920x1080, table top y ~ 800.
 export const INK = '#1B2547';
 
-export const BarBack: React.FC<{ t: number }> = ({ t }) => (
-  <g>
-    <defs>
+export const BarDefs: React.FC = () => (
+  <defs>
       <linearGradient id="barWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#6B3F52" /><stop offset="100%" stopColor="#8E5A5A" /></linearGradient>
       <linearGradient id="barNight" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#14214E" /><stop offset="100%" stopColor="#4A5CA8" /></linearGradient>
       <linearGradient id="barFloor" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#5A3A33" /><stop offset="100%" stopColor="#32201F" /></linearGradient>
       <radialGradient id="barGlow" cx="50%" cy="50%" r="50%"><stop offset="0%" stopColor="#FFD08A" stopOpacity={0.55} /><stop offset="100%" stopColor="#FFD08A" stopOpacity={0} /></radialGradient>
     </defs>
+);
+
+export const BarBack: React.FC<{ t: number }> = ({ t }) => (
+  <g>
+    <BarDefs />
     <rect x={-400} y={-300} width={2720} height={1000} fill="url(#barWall)" />
     <rect x={-400} y={700} width={2720} height={700} fill="url(#barFloor)" />
     <rect x={-400} y={690} width={2720} height={22} fill="#2A1A1A" stroke={INK} strokeWidth={4} />
@@ -76,10 +80,10 @@ export const BarTable: React.FC<{ y?: number }> = ({ y = 800 }) => (
 
 const P = (o: Partial<Pose>): Pose => ({ ...basePose, ...o });
 /** The group, five guests seated round the table (hips hidden behind it). */
-export const BarGuests: React.FC<{ t: number; names?: CastName[] }> = ({ t, names = ['guestA', 'guestB', 'guestC', 'guestD', 'guestE'] }) => (
+export const BarGuests: React.FC<{ t: number; names?: CastName[]; over?: (i: number) => Partial<Pose> }> = ({ t, names = ['guestA', 'guestB', 'guestC', 'guestD', 'guestE'], over }) => (
   <g>
     {names.map((n, i) => (
-      <Hero key={n} look={LOOKS[n]} shadow={0} pose={P({ x: 520 + i * 220, y: 780 + (i % 2) * 10, scale: 0.9, yaw: i < 2 ? 0.3 : i > 2 ? -0.3 : 0, tilt: Math.sin(t / 22 + i) * 1.2, expr: 'neutral', blink: (t + i * 17) % 90 > 87 ? 1 : 0, armR: { a: 60 + (i % 2) * 20, b: 40 } })} />
+      <Hero key={n} look={LOOKS[n]} shadow={0} pose={P({ x: 520 + i * 220, y: 780 + (i % 2) * 10, scale: 0.9, yaw: i < 2 ? 0.3 : i > 2 ? -0.3 : 0, tilt: Math.sin(t / 22 + i) * 1.2, expr: 'neutral', blink: (t + i * 17) % 90 > 87 ? 1 : 0, armR: { a: 60 + (i % 2) * 20, b: 40 }, ...(over ? over(i) : {}) })} />
     ))}
   </g>
 );

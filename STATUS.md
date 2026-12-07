@@ -45,5 +45,8 @@ Not pushed because the repo is public. Ask for the rar if that episode is needed
 - BAR set: `studio/src/jensen/BarSet.tsx` (BarBack window/neon/clock, BarTable, BarGuests). S001 drawn (`renders/S001_v1.png`), waiting for user's look.
 - Still check: `cd studio && npx remotion still src/index.ts JensenSpyTrap out/x.png --frame=<global frame>` (+ browser flags as in render.sh).
 
+- S002-S009 drawn (`studio/src/episodes/jensen-spy-trap/shots/P01.tsx`, same BAR set, new cameras; `renders/board_P01_v1.jpg`). Paragraph P01 (S001-S009) done. Alice = guestB, neutral face.
+- Board render: `npx remotion render src/index.ts JensenSpyTrapBoard out/b --sequence --image-format=jpeg --frames=0-8 ...`
+
 ## Next action
-Show S001 still to the user. Then S002-S009 (same BAR set, new angles; Jensen's entry is S016). Push after every shot.
+Draw P02 (S010-S015): reaction shots, Jensen portrait card (S011), coins/towers (S012), clock + empty door (S014). Then P03 (Jensen enters, S016). Push after every paragraph or shot. Do not ask the user for permission (HANDOFF rule).

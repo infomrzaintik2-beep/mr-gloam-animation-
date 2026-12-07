@@ -8,14 +8,14 @@ Regenerate (keeps statuses): `python3 tools/make_shots.py`.
 
 ## P01 (BAR) 0.0s-15.5s
 - S001 | 0.00-0.78 | drawn | "It's June" | Night, Taipei skyline through the window, neon sign. Small bar, group of suits round a table drinking whiskey (AI-industry crowd, faces neutral). TEXT: "Taipei, June 2024" + clock past midnight
-- S002 | 0.78-1.92 | todo | "2024," | same scene, new angle: medium of the same beat
-- S003 | 1.92-4.25 | todo | "well past midnight in Taipei, Taiwan." | same scene, new angle: close-up of the same beat
-- S004 | 4.72-6.47 | todo | "A group of big names from the AI" | Table wide: five generic men and women, glasses of whiskey, one woman (Alice, neutral face, only a silhouette-level design) in the middle
-- S005 | 6.47-8.55 | todo | "industry is drinking whiskey in a bar." | same scene, new angle: insert/detail of the same beat
-- S006 | 9.00-10.86 | todo | "Then a woman at the table makes" | Close-up of her hand raising a finger, bet gesture; others turn heads
-- S007 | 10.86-12.58 | todo | "a bet. She says she can" | same scene, new angle: low angle of the same beat
-- S008 | 12.58-13.82 | todo | "get Jensen Huang to" | same scene, new angle: over-shoulder of the same beat
-- S009 | 13.82-15.50 | todo | "walk through that door, right now." | Bar door, still closed, warm light at the edge. Push-in. Jensen is NOT shown yet
+- S002 | 0.78-1.92 | drawn | "2024," | same scene, new angle: medium of the same beat
+- S003 | 1.92-4.25 | drawn | "well past midnight in Taipei, Taiwan." | same scene, new angle: close-up of the same beat
+- S004 | 4.72-6.47 | drawn | "A group of big names from the AI" | Table wide: five generic men and women, glasses of whiskey, one woman (Alice, neutral face, only a silhouette-level design) in the middle
+- S005 | 6.47-8.55 | drawn | "industry is drinking whiskey in a bar." | same scene, new angle: insert/detail of the same beat
+- S006 | 9.00-10.86 | drawn | "Then a woman at the table makes" | Close-up of her hand raising a finger, bet gesture; others turn heads
+- S007 | 10.86-12.58 | drawn | "a bet. She says she can" | same scene, new angle: low angle of the same beat
+- S008 | 12.58-13.82 | drawn | "get Jensen Huang to" | same scene, new angle: over-shoulder of the same beat
+- S009 | 13.82-15.50 | drawn | "walk through that door, right now." | Bar door, still closed, warm light at the edge. Push-in. Jensen is NOT shown yet
 
 ## P02 (BAR) 16.0s-26.2s
 - S010 | 16.00-17.10 | todo | "Nobody believes her." | Reaction shots: the group shaking heads, smirks, one laughs
