@@ -29,9 +29,9 @@ export type Look = {
   shoe: string;
   face: string;
   hair: string;
-  extra?: 'hood' | 'curls' | 'bunches' | 'bob' | 'suit';
+  extra?: 'hood' | 'curls' | 'bunches' | 'bob' | 'suit' | 'jensen';
 };
-export type CastName = 'pip' | 'pipHood' | 'pipInk' | 'mo' | 'sis' | 'mom' | 'suit';
+export type CastName = 'pip' | 'pipHood' | 'pipInk' | 'mo' | 'sis' | 'mom' | 'suit' | 'jensen' | 'guestA' | 'guestB' | 'guestC' | 'guestD' | 'guestE';
 export const LOOKS: Record<CastName, Look> = {
   // A: Pip as built
   pip: { skin: C.skin, skinShade: C.skinShade, hand: C.skin, jacket: C.jacket, jacketShade: C.jacketShade, accent: C.jacketShade, limb: C.limb, line: C.ink, shoe: C.shoe, face: C.ink, hair: C.ink },
@@ -46,6 +46,15 @@ export const LOOKS: Record<CastName, Look> = {
   sis: { skin: C.skin, skinShade: C.skinShade, hand: C.skin, jacket: '#3E8C86', jacketShade: '#2F6E69', accent: '#F28C6A', limb: '#3A3446', line: '#14121C', shoe: '#F28C6A', face: C.ink, hair: '#3A2620', extra: 'bunches' },
   mom: { skin: C.skin, skinShade: C.skinShade, hand: C.skin, jacket: '#8A5A6A', jacketShade: '#704858', accent: '#E9C46A', limb: '#3A3446', line: '#14121C', shoe: '#5A4A6A', face: C.ink, hair: '#5A3226', extra: 'bob' },
   suit: { skin: '#D9C6AE', skinShade: '#C2AE96', hand: '#D9C6AE', jacket: '#2B2F3A', jacketShade: '#20232C', accent: '#A8323E', limb: '#2B2F3A', line: '#0E0F14', shoe: '#14151A', face: C.ink, hair: '#17141A', extra: 'suit' },
+  // Jensen Huang (episode jensen-spy-trap, locked 7 Dec 2026): swept-back grey hair, thin glasses, black leather jacket
+  // (collar up) over a black tee, dark jeans, black shoes. Navy outline #1B2547 like the stadium cast.
+  jensen: { skin: '#EFCFAE', skinShade: '#D9B38F', hand: '#EFCFAE', jacket: '#1C1F2B', jacketShade: '#0F1118', accent: '#3C4260', limb: '#262C45', line: '#1B2547', shoe: '#14161E', face: '#1B2547', hair: '#B9BECB', extra: 'jensen' },
+  // generic bar guests (faces neutral, simple): same rig, own colours
+  guestA: { skin: '#E8C39E', skinShade: '#D2A87F', hand: '#E8C39E', jacket: '#2D4F8B', jacketShade: '#223C6C', accent: '#EDE8DE', limb: '#2D4F8B', line: '#1B2547', shoe: '#1B1E2A', face: '#1B2547', hair: '#3B2A22', extra: 'suit' },
+  guestB: { skin: '#C98E68', skinShade: '#B07A58', hand: '#C98E68', jacket: '#7A2E48', jacketShade: '#5E2236', accent: '#F2C94C', limb: '#7A2E48', line: '#1B2547', shoe: '#1B1E2A', face: '#1B2547', hair: '#1E1A22', extra: 'bob' },
+  guestC: { skin: '#F1D2B5', skinShade: '#DDB894', hand: '#F1D2B5', jacket: '#3E7A5E', jacketShade: '#2E5E48', accent: '#EDE8DE', limb: '#3E7A5E', line: '#1B2547', shoe: '#1B1E2A', face: '#1B2547', hair: '#8A5A3A', extra: 'suit' },
+  guestD: { skin: '#B98563', skinShade: '#9F6F50', hand: '#B98563', jacket: '#555A6E', jacketShade: '#3F4355', accent: '#E8453C', limb: '#555A6E', line: '#1B2547', shoe: '#1B1E2A', face: '#1B2547', hair: '#22201F', extra: 'suit' },
+  guestE: { skin: '#E8C39E', skinShade: '#D2A87F', hand: '#E8C39E', jacket: '#B8493A', jacketShade: '#923A2E', accent: '#EDE8DE', limb: '#3A3446', line: '#1B2547', shoe: '#1B1E2A', face: '#1B2547', hair: '#5A3226', extra: 'bob' },
 };
 
 // ---------- the hero ----------
@@ -359,6 +368,15 @@ export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?
           <path d="M -7 -112 L 7 -112 L 9 -100 L 5 -64 L 0 -56 L -5 -64 L -9 -100 Z" fill={L.accent} />
           <path d="M -26 -116 L 0 -54 M 26 -116 L 0 -54" stroke={L.line} strokeWidth={4} />
         </g>
+      ) : L.extra === 'jensen' ? (
+        // black tee in the V of the jacket, a silver zip pull, a leather sheen, and the collar turned up either side of the jaw
+        <g>
+          <path d="M -16 -116 L 0 -78 L 16 -116 Z" fill="#0A0B10" stroke={L.line} strokeWidth={3} strokeLinejoin="round" />
+          <path d="M -34 -96 Q -30 -56 -34 -18" stroke="#4A5068" strokeWidth={4} fill="none" strokeLinecap="round" opacity={0.55} />
+          <rect x={-3} y={-74} width={6} height={12} rx={2} fill="#C9CFDB" stroke={L.line} strokeWidth={2} />
+          <path d="M -20 -116 L -54 -134 L -60 -108 L -38 -100 Z" fill={L.accent} stroke={L.line} strokeWidth={4} strokeLinejoin="round" />
+          <path d="M 20 -116 L 54 -134 L 60 -108 L 38 -100 Z" fill={L.accent} stroke={L.line} strokeWidth={4} strokeLinejoin="round" />
+        </g>
       ) : (
         <path d="M -22 -118 Q 0 -100 22 -118" stroke={L.accent} strokeWidth={6} fill="none" strokeLinecap="round" />
       )}
@@ -368,7 +386,7 @@ export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?
     <g transform={`rotate(${pose.tilt}) rotate(${pose.headTilt} 0 ${HEAD.y + 40})`}>
       <circle cx={HEAD.x} cy={HEAD.y} r={HEAD.r} fill={L.skin} stroke={L.line} strokeWidth={4} />
       <path d={`M ${HEAD.x + 14} ${HEAD.y + 58} A ${HEAD.r} ${HEAD.r} 0 0 0 ${HEAD.x + 60} ${HEAD.y + 14} A 70 70 0 0 1 ${HEAD.x + 14} ${HEAD.y + 58} Z`} fill={L.skinShade} />
-      {L.extra === 'bunches' || L.extra === 'bob' || L.extra === 'suit' ? null : (
+      {L.extra === 'bunches' || L.extra === 'bob' || L.extra === 'suit' || L.extra === 'jensen' ? null : (
         <path transform={`translate(${-pose.yaw * 16} 0)`} d={`M -6 ${HEAD.y - 60} q 10 -26 30 -18 q -16 2 -14 16 q -8 -10 -16 2 Z`} fill={L.hair} />
       )}
       {L.extra === 'bunches' ? (
@@ -398,7 +416,22 @@ export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?
         // short combed-back hair with a hard side parting
         <path transform={`translate(${-pose.yaw * 14} 0)`} d={`M -60 ${HEAD.y - 18} Q -64 ${HEAD.y - 70} 4 ${HEAD.y - 68} Q 64 ${HEAD.y - 64} 60 ${HEAD.y - 18} Q 52 ${HEAD.y - 44} 18 ${HEAD.y - 46} L 12 ${HEAD.y - 54} L 6 ${HEAD.y - 46} Q -44 ${HEAD.y - 46} -60 ${HEAD.y - 18} Z`} fill={L.hair} />
       ) : null}
+      {L.extra === 'jensen' ? (
+        // swept-back grey hair: tall at the front, combed back, grey at the temples
+        <g transform={`translate(${-pose.yaw * 14} 0)`} stroke={L.line} strokeWidth={4} strokeLinejoin="round">
+          <path d={`M -62 ${HEAD.y + 6} Q -72 ${HEAD.y - 70} -4 ${HEAD.y - 80} Q 70 ${HEAD.y - 82} 62 ${HEAD.y + 6} Q 58 ${HEAD.y - 24} 40 ${HEAD.y - 38} Q 8 ${HEAD.y - 52} -22 ${HEAD.y - 44} Q -48 ${HEAD.y - 34} -62 ${HEAD.y + 6} Z`} fill={L.hair} />
+          <path d={`M -34 ${HEAD.y - 58} Q -6 ${HEAD.y - 72} 30 ${HEAD.y - 62} M -44 ${HEAD.y - 40} Q -8 ${HEAD.y - 56} 40 ${HEAD.y - 44}`} fill="none" stroke="#8D93A5" strokeWidth={3} strokeLinecap="round" />
+        </g>
+      ) : null}
       <Face expr={pose.expr} blink={pose.blink} look={pose.look} glasses={pose.glasses} yaw={pose.yaw} ink={L.face} glint={pose.glint} glintColor={pose.glintColor} />
+      {L.extra === 'jensen' ? (
+        // thin-frame glasses over the eyes (same face squeeze as the Face when he turns)
+        <g transform={`translate(${pose.yaw * 30} 0) scale(${1 - 0.28 * Math.min(1, Math.abs(pose.yaw))} 1)`} fill="#FFFFFF" fillOpacity={0.18} stroke="#2B2F3F" strokeWidth={3.5} strokeLinejoin="round">
+          <rect x={-40} y={HEAD.y - 20} width={38} height={30} rx={10} />
+          <rect x={2} y={HEAD.y - 20} width={38} height={30} rx={10} />
+          <path d={`M -2 ${HEAD.y - 8} Q 0 ${HEAD.y - 12} 2 ${HEAD.y - 8} M -40 ${HEAD.y - 10} L -58 ${HEAD.y - 14} M 40 ${HEAD.y - 10} L 58 ${HEAD.y - 14}`} fill="none" />
+        </g>
+      ) : null}
       {L.extra === 'curls'
         ? [-150, -125, -100, -78, -55, -30].map((deg, k) => {
             const a = (deg * Math.PI) / 180;

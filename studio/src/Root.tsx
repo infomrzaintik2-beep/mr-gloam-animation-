@@ -5,6 +5,7 @@ import { STUDIO } from './studio.config';
 import { EPISODES } from './episodes';
 import { CastSheet } from './CastSheet';
 import { Demo2, Demo2Board, DEMO2_LEN } from './stadium/Demo2';
+import { JensenCast } from './jensen/JensenCast';
 
 // Every episode gets two compositions: <Id> (the film) and <Id>Board (one frame per shot, at its key frame, for the
 // storyboard). Cast renders the cast sheet.
@@ -22,6 +23,7 @@ export const Root: React.FC = () => {
       ))}
       <Composition id="Demo2" component={Demo2} durationInFrames={DEMO2_LEN} {...common} />
       <Composition id="Demo2Board" component={Demo2Board} durationInFrames={6} {...common} />
+      <Composition id="JensenCast" component={JensenCast} durationInFrames={1} {...common} />
       <Composition id="Cast" component={CastSheet} durationInFrames={1} {...common} />
     </>
   );
