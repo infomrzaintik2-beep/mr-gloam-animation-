@@ -40,3 +40,7 @@ Read STYLE.md. It is locked.
    Never leave work uncommitted; the limit can hit at any moment.
 5. STATUS.md always ends with the single next action.
 6. Do not redo finished shots unless the user asks.
+
+## Where the user's data lives
+All topic/script/notes from the user go into the repo (episode folder) so the user only sends the start prompt to each Claude.
+Audio only after the repo is Private. Never commit tokens.
