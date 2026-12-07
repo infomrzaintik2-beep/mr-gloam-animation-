@@ -333,149 +333,149 @@ Regenerate (keeps statuses): `python3 tools/make_shots.py`.
 - S268 | 419.38-420.39 | drawn | "138 times, and" | same scene, new angle: wide of the same beat
 - S269 | 420.39-422.20 | drawn | "I don't know" 122 times. He" | Counter slam "I don't know x122"
 - S270 | 422.20-423.98 | drawn | "couldn't say how many chips Nvidia" | Empty chip crate icon with "?"
-- S271 | 423.98-424.96 | todo | "sold to Megaspeed," | same scene, new angle: medium of the same beat
-- S272 | 424.96-425.81 | todo | "or what" | same scene, new angle: close-up of the same beat
-- S273 | 425.81-427.54 | todo | "due diligence the company" | Checklist with blank boxes
-- S274 | 427.54-428.52 | todo | "ran on Alice." | same scene, new angle: insert/detail of the same beat
-- S275 | 428.76-430.00 | todo | "He admitted he'd" | same scene, new angle: low angle of the same beat
-- S276 | 430.00-430.96 | todo | "routinely" | same scene, new angle: over-shoulder of the same beat
-- S277 | 430.96-432.82 | todo | "deleted messages," | Phone with messages dissolving
-- S278 | 432.82-434.06 | todo | "including with the" | same scene, new angle: push-in of the same beat
-- S279 | 434.06-435.04 | todo | "president, and" | same scene, new angle: reaction of the same beat
-- S280 | 435.04-436.27 | todo | "promised to" | Phone with lock icon
-- S281 | 436.27-438.00 | todo | "preserve them going forward." | same scene, new angle: wide of the same beat
+- S271 | 423.98-424.96 | drawn | "sold to Megaspeed," | same scene, new angle: medium of the same beat
+- S272 | 424.96-425.81 | drawn | "or what" | same scene, new angle: close-up of the same beat
+- S273 | 425.81-427.54 | drawn | "due diligence the company" | Checklist with blank boxes
+- S274 | 427.54-428.52 | drawn | "ran on Alice." | same scene, new angle: insert/detail of the same beat
+- S275 | 428.76-430.00 | drawn | "He admitted he'd" | same scene, new angle: low angle of the same beat
+- S276 | 430.00-430.96 | drawn | "routinely" | same scene, new angle: over-shoulder of the same beat
+- S277 | 430.96-432.82 | drawn | "deleted messages," | Phone with messages dissolving
+- S278 | 432.82-434.06 | drawn | "including with the" | same scene, new angle: push-in of the same beat
+- S279 | 434.06-435.04 | drawn | "president, and" | same scene, new angle: reaction of the same beat
+- S280 | 435.04-436.27 | drawn | "promised to" | Phone with lock icon
+- S281 | 436.27-438.00 | drawn | "preserve them going forward." | same scene, new angle: wide of the same beat
 
 ## P30 (HEARING) 438.4s-465.5s
-- S282 | 438.43-439.97 | todo | "He said he cut off contact with" | Calendar mid-2026, phone call hanging up
-- S283 | 439.97-441.64 | todo | "Alice around the middle of" | same scene, new angle: medium of the same beat
-- S284 | 441.64-442.54 | todo | "2026," | same scene, new angle: close-up of the same beat
-- S285 | 442.54-444.20 | todo | "after Nvidia's general counsel," | same scene, new angle: insert/detail of the same beat
-- S286 | 444.20-444.76 | todo | "Tim Teter," | Card "Tim Teter, Nvidia general counsel"
-- S287 | 444.76-445.70 | todo | "advised him to." | same scene, new angle: low angle of the same beat
-- S288 | 446.02-447.74 | todo | "Teter, who testified the next" | same scene, new angle: over-shoulder of the same beat
-- S289 | 447.74-449.14 | todo | "day, has reportedly" | same scene, new angle: push-in of the same beat
-- S290 | 449.14-451.10 | todo | "contradicted Jensen on other points." | Two speech bubbles clash (reportedly)
-- S291 | 451.52-452.74 | todo | "Republican Chairman" | same scene, new angle: reaction of the same beat
-- S292 | 452.74-454.24 | todo | "Brian Mast said most of Jensen's" | Card "Rep. Brian Mast, Chairman"; quote "I don't know / I don't recall"
-- S293 | 454.24-455.89 | todo | "answers were I don't know"" | same scene, new angle: wide of the same beat
-- S294 | 455.89-457.36 | todo | "or I don't recall."" | same scene, new angle: medium of the same beat
-- S295 | 457.80-459.32 | todo | "Some lawmakers called it" | same scene, new angle: close-up of the same beat
-- S296 | 459.32-460.91 | todo | "willful blindness, and China" | Blindfold icon on a figure
-- S297 | 460.91-461.85 | todo | "Committee Chairman" | same scene, new angle: insert/detail of the same beat
-- S298 | 461.85-463.57 | todo | "John Moolenaar called him very" | Card "Rep. John Moolenaar, China Committee Chairman"; "very naive" quote attributed
-- S299 | 463.57-465.46 | todo | "naive about the China challenge." | same scene, new angle: low angle of the same beat
+- S282 | 438.43-439.97 | drawn | "He said he cut off contact with" | Calendar mid-2026, phone call hanging up
+- S283 | 439.97-441.64 | drawn | "Alice around the middle of" | same scene, new angle: medium of the same beat
+- S284 | 441.64-442.54 | drawn | "2026," | same scene, new angle: close-up of the same beat
+- S285 | 442.54-444.20 | drawn | "after Nvidia's general counsel," | same scene, new angle: insert/detail of the same beat
+- S286 | 444.20-444.76 | drawn | "Tim Teter," | Card "Tim Teter, Nvidia general counsel"
+- S287 | 444.76-445.70 | drawn | "advised him to." | same scene, new angle: low angle of the same beat
+- S288 | 446.02-447.74 | drawn | "Teter, who testified the next" | same scene, new angle: over-shoulder of the same beat
+- S289 | 447.74-449.14 | drawn | "day, has reportedly" | same scene, new angle: push-in of the same beat
+- S290 | 449.14-451.10 | drawn | "contradicted Jensen on other points." | Two speech bubbles clash (reportedly)
+- S291 | 451.52-452.74 | drawn | "Republican Chairman" | same scene, new angle: reaction of the same beat
+- S292 | 452.74-454.24 | drawn | "Brian Mast said most of Jensen's" | Card "Rep. Brian Mast, Chairman"; quote "I don't know / I don't recall"
+- S293 | 454.24-455.89 | drawn | "answers were I don't know"" | same scene, new angle: wide of the same beat
+- S294 | 455.89-457.36 | drawn | "or I don't recall."" | same scene, new angle: medium of the same beat
+- S295 | 457.80-459.32 | drawn | "Some lawmakers called it" | same scene, new angle: close-up of the same beat
+- S296 | 459.32-460.91 | drawn | "willful blindness, and China" | Blindfold icon on a figure
+- S297 | 460.91-461.85 | drawn | "Committee Chairman" | same scene, new angle: insert/detail of the same beat
+- S298 | 461.85-463.57 | drawn | "John Moolenaar called him very" | Card "Rep. John Moolenaar, China Committee Chairman"; "very naive" quote attributed
+- S299 | 463.57-465.46 | drawn | "naive about the China challenge." | same scene, new angle: low angle of the same beat
 
 ## P31 (SENATE) 465.9s-479.1s
-- S300 | 465.91-467.69 | todo | "Two days later came the main event:" | Calendar "Dec 3", Senate Banking hearing room, wide shot
-- S301 | 467.69-468.32 | todo | "Jensen's" | same scene, new angle: over-shoulder of the same beat
-- S302 | 468.32-469.54 | todo | "first public testimony," | Jensen alone at the witness table, camera flashes
-- S303 | 469.54-471.77 | todo | "before the Senate Banking Committee." | same scene, new angle: push-in of the same beat
-- S304 | 472.20-473.02 | todo | "Senators from" | same scene, new angle: reaction of the same beat
-- S305 | 473.02-475.30 | todo | "both parties went after him. Chairman" | Two sides of senators leaning in
-- S306 | 475.30-476.65 | todo | "Tim Scott opened by saying" | Card "Sen. Tim Scott, Chairman"; TEXT: "national security jeopardized" (his words)
-- S307 | 476.65-478.34 | todo | "national security had been" | same scene, new angle: wide of the same beat
-- S308 | 478.34-479.08 | todo | "jeopardized." | same scene, new angle: medium of the same beat
+- S300 | 465.91-467.69 | drawn | "Two days later came the main event:" | Calendar "Dec 3", Senate Banking hearing room, wide shot
+- S301 | 467.69-468.32 | drawn | "Jensen's" | same scene, new angle: over-shoulder of the same beat
+- S302 | 468.32-469.54 | drawn | "first public testimony," | Jensen alone at the witness table, camera flashes
+- S303 | 469.54-471.77 | drawn | "before the Senate Banking Committee." | same scene, new angle: push-in of the same beat
+- S304 | 472.20-473.02 | drawn | "Senators from" | same scene, new angle: reaction of the same beat
+- S305 | 473.02-475.30 | drawn | "both parties went after him. Chairman" | Two sides of senators leaning in
+- S306 | 475.30-476.65 | drawn | "Tim Scott opened by saying" | Card "Sen. Tim Scott, Chairman"; TEXT: "national security jeopardized" (his words)
+- S307 | 476.65-478.34 | drawn | "national security had been" | same scene, new angle: wide of the same beat
+- S308 | 478.34-479.08 | drawn | "jeopardized." | same scene, new angle: medium of the same beat
 
 ## P32 (SENATE) 479.5s-498.5s
-- S309 | 479.52-480.95 | todo | "And then Jensen made the" | Hush: gavel pauses, room silent
-- S310 | 480.95-482.52 | todo | "admission that dominated" | same scene, new angle: close-up of the same beat
-- S311 | 482.52-483.81 | todo | "headlines. For the" | same scene, new angle: insert/detail of the same beat
-- S312 | 483.81-484.39 | todo | "first time," | Jensen close-up, deep breath
-- S313 | 484.39-485.19 | todo | "publicly," | same scene, new angle: low angle of the same beat
-- S314 | 485.19-486.57 | todo | "he acknowledged that" | same scene, new angle: over-shoulder of the same beat
-- S315 | 486.57-489.05 | todo | "computers with Nvidia chips inside are being" | same scene, new angle: push-in of the same beat
-- S316 | 489.05-490.48 | todo | "smuggled into China," | Computer boxes with chips inside crossing the border
-- S317 | 490.48-491.44 | todo | "something he had" | same scene, new angle: reaction of the same beat
-- S318 | 491.44-492.02 | todo | "long denied." | Old denial speech bubble crossed out
-- S319 | 492.37-493.69 | todo | "He insisted Megaspeed" | same scene, new angle: wide of the same beat
-- S320 | 493.69-494.63 | todo | "wasn't responsible," | Megaspeed sign with "not responsible" card
-- S321 | 494.63-496.42 | todo | "and suggested diversion could" | same scene, new angle: medium of the same beat
-- S322 | 496.42-497.18 | todo | "be happening" | same scene, new angle: close-up of the same beat
-- S323 | 497.18-498.53 | todo | "further down the supply chain." | Supply chain diagram, arrow leaks at a lower node
+- S309 | 479.52-480.95 | drawn | "And then Jensen made the" | Hush: gavel pauses, room silent
+- S310 | 480.95-482.52 | drawn | "admission that dominated" | same scene, new angle: close-up of the same beat
+- S311 | 482.52-483.81 | drawn | "headlines. For the" | same scene, new angle: insert/detail of the same beat
+- S312 | 483.81-484.39 | drawn | "first time," | Jensen close-up, deep breath
+- S313 | 484.39-485.19 | drawn | "publicly," | same scene, new angle: low angle of the same beat
+- S314 | 485.19-486.57 | drawn | "he acknowledged that" | same scene, new angle: over-shoulder of the same beat
+- S315 | 486.57-489.05 | drawn | "computers with Nvidia chips inside are being" | same scene, new angle: push-in of the same beat
+- S316 | 489.05-490.48 | drawn | "smuggled into China," | Computer boxes with chips inside crossing the border
+- S317 | 490.48-491.44 | drawn | "something he had" | same scene, new angle: reaction of the same beat
+- S318 | 491.44-492.02 | drawn | "long denied." | Old denial speech bubble crossed out
+- S319 | 492.37-493.69 | drawn | "He insisted Megaspeed" | same scene, new angle: wide of the same beat
+- S320 | 493.69-494.63 | drawn | "wasn't responsible," | Megaspeed sign with "not responsible" card
+- S321 | 494.63-496.42 | drawn | "and suggested diversion could" | same scene, new angle: medium of the same beat
+- S322 | 496.42-497.18 | drawn | "be happening" | same scene, new angle: close-up of the same beat
+- S323 | 497.18-498.53 | drawn | "further down the supply chain." | Supply chain diagram, arrow leaks at a lower node
 
 ## P33 (MONEY) 499.0s-505.5s
-- S324 | 499.00-500.74 | todo | "CBS News reports the scandal" | Market-value bubble deflating
-- S325 | 500.74-502.22 | todo | "has wiped out roughly" | same scene, new angle: insert/detail of the same beat
-- S326 | 502.22-504.00 | todo | "1.5 trillion dollars of" | Giant "$1.5 trillion" counter. TEXT: "CBS News reports"
-- S327 | 504.00-505.46 | todo | "Nvidia's market value." | same scene, new angle: low angle of the same beat
+- S324 | 499.00-500.74 | drawn | "CBS News reports the scandal" | Market-value bubble deflating
+- S325 | 500.74-502.22 | drawn | "has wiped out roughly" | same scene, new angle: insert/detail of the same beat
+- S326 | 502.22-504.00 | drawn | "1.5 trillion dollars of" | Giant "$1.5 trillion" counter. TEXT: "CBS News reports"
+- S327 | 504.00-505.46 | drawn | "Nvidia's market value." | same scene, new angle: low angle of the same beat
 
 ## P34 (CAPITOL) 505.9s-537.4s
-- S328 | 505.87-507.20 | todo | "And this isn't over." | Calendar "Thu, Dec 10", classified House Intelligence hearing door
-- S329 | 507.56-509.43 | todo | "Jensen is due back on Capitol Hill this" | same scene, new angle: over-shoulder of the same beat
-- S330 | 509.43-510.76 | todo | "Thursday, December 10," | same scene, new angle: push-in of the same beat
-- S331 | 510.76-512.13 | todo | "for a classified House" | same scene, new angle: reaction of the same beat
-- S332 | 512.13-514.35 | todo | "Intelligence Committee hearing. The" | same scene, new angle: wide of the same beat
-- S333 | 514.35-515.84 | todo | "Senate Banking Committee has" | Subpoena paper flying
-- S334 | 515.84-517.69 | todo | "signaled it may subpoena Nvidia board" | same scene, new angle: medium of the same beat
-- S335 | 517.69-519.22 | todo | "members, and authorized a" | same scene, new angle: close-up of the same beat
-- S336 | 519.22-521.04 | todo | "subpoena for Commerce Secretary" | same scene, new angle: insert/detail of the same beat
-- S337 | 521.04-522.91 | todo | "Howard Lutnick if he doesn't appear at" | Card "Howard Lutnick, Commerce Secretary"; TEXT: "Dec 17 (reportedly public hearing)"
-- S338 | 522.91-524.80 | todo | "a public hearing on December 17." | same scene, new angle: low angle of the same beat
-- S339 | 525.21-526.51 | todo | "Nvidia's own board says its" | same scene, new angle: over-shoulder of the same beat
-- S340 | 526.51-528.36 | todo | "independent investigation" | Board table again, progress bar
-- S341 | 528.36-530.52 | todo | "will proceed to conclusion. The" | same scene, new angle: push-in of the same beat
-- S342 | 530.52-532.19 | todo | "Justice Department is running a" | DOJ-style building icon, "criminal investigation into Megaspeed"
-- S343 | 532.19-534.04 | todo | "criminal investigation into" | same scene, new angle: reaction of the same beat
-- S344 | 534.04-535.88 | todo | "Megaspeed, and Commerce has now added" | same scene, new angle: wide of the same beat
-- S345 | 535.88-536.72 | todo | "Megaspeed to its" | same scene, new angle: medium of the same beat
-- S346 | 536.72-537.39 | todo | "trade blacklist." | Blacklist stamp on Megaspeed sign
+- S328 | 505.87-507.20 | drawn | "And this isn't over." | Calendar "Thu, Dec 10", classified House Intelligence hearing door
+- S329 | 507.56-509.43 | drawn | "Jensen is due back on Capitol Hill this" | same scene, new angle: over-shoulder of the same beat
+- S330 | 509.43-510.76 | drawn | "Thursday, December 10," | same scene, new angle: push-in of the same beat
+- S331 | 510.76-512.13 | drawn | "for a classified House" | same scene, new angle: reaction of the same beat
+- S332 | 512.13-514.35 | drawn | "Intelligence Committee hearing. The" | same scene, new angle: wide of the same beat
+- S333 | 514.35-515.84 | drawn | "Senate Banking Committee has" | Subpoena paper flying
+- S334 | 515.84-517.69 | drawn | "signaled it may subpoena Nvidia board" | same scene, new angle: medium of the same beat
+- S335 | 517.69-519.22 | drawn | "members, and authorized a" | same scene, new angle: close-up of the same beat
+- S336 | 519.22-521.04 | drawn | "subpoena for Commerce Secretary" | same scene, new angle: insert/detail of the same beat
+- S337 | 521.04-522.91 | drawn | "Howard Lutnick if he doesn't appear at" | Card "Howard Lutnick, Commerce Secretary"; TEXT: "Dec 17 (reportedly public hearing)"
+- S338 | 522.91-524.80 | drawn | "a public hearing on December 17." | same scene, new angle: low angle of the same beat
+- S339 | 525.21-526.51 | drawn | "Nvidia's own board says its" | same scene, new angle: over-shoulder of the same beat
+- S340 | 526.51-528.36 | drawn | "independent investigation" | Board table again, progress bar
+- S341 | 528.36-530.52 | drawn | "will proceed to conclusion. The" | same scene, new angle: push-in of the same beat
+- S342 | 530.52-532.19 | drawn | "Justice Department is running a" | DOJ-style building icon, "criminal investigation into Megaspeed"
+- S343 | 532.19-534.04 | drawn | "criminal investigation into" | same scene, new angle: reaction of the same beat
+- S344 | 534.04-535.88 | drawn | "Megaspeed, and Commerce has now added" | same scene, new angle: wide of the same beat
+- S345 | 535.88-536.72 | drawn | "Megaspeed to its" | same scene, new angle: medium of the same beat
+- S346 | 536.72-537.39 | drawn | "trade blacklist." | Blacklist stamp on Megaspeed sign
 
 ## P35 (OFFICE) 537.8s-561.8s
-- S347 | 537.79-539.35 | todo | "So, is Alice Huang" | Big question: "Is Alice Huang actually a spy?"
-- S348 | 539.35-540.50 | todo | "actually a spy?" | same scene, new angle: close-up of the same beat
-- S349 | 540.98-542.60 | todo | "Here's the part many videos" | same scene, new angle: insert/detail of the same beat
-- S350 | 542.60-543.21 | todo | "skip:" | same scene, new angle: low angle of the same beat
-- S351 | 543.21-544.63 | todo | "nobody has proven it." | Huge "UNPROVEN" stamp
-- S352 | 545.02-546.03 | todo | "The claims come from" | same scene, new angle: over-shoulder of the same beat
-- S353 | 546.03-547.60 | todo | "news reports citing officials." | Newspapers + official silhouette
-- S354 | 547.98-549.00 | todo | "Attorney General" | same scene, new angle: push-in of the same beat
-- S355 | 549.00-550.57 | todo | "Todd Blanche has said the Justice" | Card "AG Todd Blanche: no conclusion yet"
-- S356 | 550.57-552.29 | todo | "Department hasn't reached a conclusion." | same scene, new angle: reaction of the same beat
-- S357 | 552.66-553.41 | todo | "Megaspeed" | same scene, new angle: wide of the same beat
-- S358 | 553.41-554.43 | todo | "denies wrongdoing." | Megaspeed denial stamp
-- S359 | 554.84-556.87 | todo | "And skeptics point out the relationship was" | same scene, new angle: medium of the same beat
-- S360 | 556.87-557.60 | todo | "never hidden." | Photo wall visible online, public view
-- S361 | 557.95-559.77 | todo | "Photos were all over the internet." | same scene, new angle: close-up of the same beat
-- S362 | 560.07-560.93 | todo | "Why would a spy" | same scene, new angle: insert/detail of the same beat
-- S363 | 560.93-561.77 | todo | "leave that trail?" | Question: spy footprints leading to a glowing sign
+- S347 | 537.79-539.35 | drawn | "So, is Alice Huang" | Big question: "Is Alice Huang actually a spy?"
+- S348 | 539.35-540.50 | drawn | "actually a spy?" | same scene, new angle: close-up of the same beat
+- S349 | 540.98-542.60 | drawn | "Here's the part many videos" | same scene, new angle: insert/detail of the same beat
+- S350 | 542.60-543.21 | drawn | "skip:" | same scene, new angle: low angle of the same beat
+- S351 | 543.21-544.63 | drawn | "nobody has proven it." | Huge "UNPROVEN" stamp
+- S352 | 545.02-546.03 | drawn | "The claims come from" | same scene, new angle: over-shoulder of the same beat
+- S353 | 546.03-547.60 | drawn | "news reports citing officials." | Newspapers + official silhouette
+- S354 | 547.98-549.00 | drawn | "Attorney General" | same scene, new angle: push-in of the same beat
+- S355 | 549.00-550.57 | drawn | "Todd Blanche has said the Justice" | Card "AG Todd Blanche: no conclusion yet"
+- S356 | 550.57-552.29 | drawn | "Department hasn't reached a conclusion." | same scene, new angle: reaction of the same beat
+- S357 | 552.66-553.41 | drawn | "Megaspeed" | same scene, new angle: wide of the same beat
+- S358 | 553.41-554.43 | drawn | "denies wrongdoing." | Megaspeed denial stamp
+- S359 | 554.84-556.87 | drawn | "And skeptics point out the relationship was" | same scene, new angle: medium of the same beat
+- S360 | 556.87-557.60 | drawn | "never hidden." | Photo wall visible online, public view
+- S361 | 557.95-559.77 | drawn | "Photos were all over the internet." | same scene, new angle: close-up of the same beat
+- S362 | 560.07-560.93 | drawn | "Why would a spy" | same scene, new angle: insert/detail of the same beat
+- S363 | 560.93-561.77 | drawn | "leave that trail?" | Question: spy footprints leading to a glowing sign
 
 ## P36 (WHITEHOUSE) 562.2s-585.8s
-- S364 | 562.23-565.38 | todo | "Then there's the fight inside Washington. Jensen has" | Washington split screen: hawks vs deal-makers
-- S365 | 565.38-567.20 | todo | "openly lobbied to sell chips to China," | Jensen shaking hands, chip crate rolling to China
-- S366 | 567.20-569.06 | todo | "and the administration allowed" | same scene, new angle: low angle of the same beat
-- S367 | 569.06-570.71 | todo | "some sales in exchange for a" | same scene, new angle: over-shoulder of the same beat
-- S368 | 570.71-571.71 | todo | "cut of the revenue." | Pie chart slice to Washington
-- S369 | 572.12-573.17 | todo | "China hawks hate that," | Hawk silhouettes
-- S370 | 573.17-574.79 | todo | "and Secretary of State" | same scene, new angle: push-in of the same beat
-- S371 | 574.79-576.52 | todo | "Marco Rubio has reportedly been" | Card "Marco Rubio (reportedly sounding the alarm)"
-- S372 | 576.52-578.09 | todo | "among those sounding the alarm." | same scene, new angle: reaction of the same beat
-- S373 | 578.56-579.88 | todo | "Treasury Secretary" | same scene, new angle: wide of the same beat
-- S374 | 579.88-581.42 | todo | "Scott Bessent even suggested" | Card "Scott Bessent"; TEXT: "other agencies backed blacklisting for months"
-- S375 | 581.42-582.96 | todo | "other agencies had backed" | same scene, new angle: medium of the same beat
-- S376 | 582.96-584.88 | todo | "blacklisting Megaspeed for months, while" | same scene, new angle: close-up of the same beat
-- S377 | 584.88-585.84 | todo | "Commerce stalled." | Commerce building with clock stuck
+- S364 | 562.23-565.38 | drawn | "Then there's the fight inside Washington. Jensen has" | Washington split screen: hawks vs deal-makers
+- S365 | 565.38-567.20 | drawn | "openly lobbied to sell chips to China," | Jensen shaking hands, chip crate rolling to China
+- S366 | 567.20-569.06 | drawn | "and the administration allowed" | same scene, new angle: low angle of the same beat
+- S367 | 569.06-570.71 | drawn | "some sales in exchange for a" | same scene, new angle: over-shoulder of the same beat
+- S368 | 570.71-571.71 | drawn | "cut of the revenue." | Pie chart slice to Washington
+- S369 | 572.12-573.17 | drawn | "China hawks hate that," | Hawk silhouettes
+- S370 | 573.17-574.79 | drawn | "and Secretary of State" | same scene, new angle: push-in of the same beat
+- S371 | 574.79-576.52 | drawn | "Marco Rubio has reportedly been" | Card "Marco Rubio (reportedly sounding the alarm)"
+- S372 | 576.52-578.09 | drawn | "among those sounding the alarm." | same scene, new angle: reaction of the same beat
+- S373 | 578.56-579.88 | drawn | "Treasury Secretary" | same scene, new angle: wide of the same beat
+- S374 | 579.88-581.42 | drawn | "Scott Bessent even suggested" | Card "Scott Bessent"; TEXT: "other agencies backed blacklisting for months"
+- S375 | 581.42-582.96 | drawn | "other agencies had backed" | same scene, new angle: medium of the same beat
+- S376 | 582.96-584.88 | drawn | "blacklisting Megaspeed for months, while" | same scene, new angle: close-up of the same beat
+- S377 | 584.88-585.84 | drawn | "Commerce stalled." | Commerce building with clock stuck
 
 ## P37 (OFFICE) 586.2s-607.2s
-- S378 | 586.22-588.07 | todo | "So there are really two stories." | "Two stories" title with two panels
-- S379 | 588.44-590.02 | todo | "A CEO who admitted to" | Panel 1: Jensen at desk, letter
-- S380 | 590.02-592.24 | todo | "cheating, with reports that it touched" | same scene, new angle: insert/detail of the same beat
-- S381 | 592.24-593.59 | todo | "his own employees. And" | Panel 1 second beat: employee silhouettes
-- S382 | 593.59-594.94 | todo | "a company tied to his" | Panel 2: Megaspeed with chip crates pouring in
-- S383 | 594.94-596.56 | todo | "relationship that received" | same scene, new angle: low angle of the same beat
-- S384 | 596.56-597.90 | todo | "billions of dollars in chips." | same scene, new angle: over-shoulder of the same beat
-- S385 | 598.33-599.88 | todo | "Whether or not Alice is" | same scene, new angle: push-in of the same beat
-- S386 | 599.88-601.25 | todo | "a spy, that's a serious" | same scene, new angle: reaction of the same beat
-- S387 | 601.25-602.59 | todo | "conflict of interest," | Scale tipped, "conflict of interest" stamp
-- S388 | 602.59-603.96 | todo | "and it exposes how much" | same scene, new angle: wide of the same beat
-- S389 | 603.96-605.29 | todo | "America's chip controls" | same scene, new angle: medium of the same beat
-- S390 | 605.29-607.20 | todo | "depend on trusting one company." | One tiny company holding up the whole map
+- S378 | 586.22-588.07 | drawn | "So there are really two stories." | "Two stories" title with two panels
+- S379 | 588.44-590.02 | drawn | "A CEO who admitted to" | Panel 1: Jensen at desk, letter
+- S380 | 590.02-592.24 | drawn | "cheating, with reports that it touched" | same scene, new angle: insert/detail of the same beat
+- S381 | 592.24-593.59 | drawn | "his own employees. And" | Panel 1 second beat: employee silhouettes
+- S382 | 593.59-594.94 | drawn | "a company tied to his" | Panel 2: Megaspeed with chip crates pouring in
+- S383 | 594.94-596.56 | drawn | "relationship that received" | same scene, new angle: low angle of the same beat
+- S384 | 596.56-597.90 | drawn | "billions of dollars in chips." | same scene, new angle: over-shoulder of the same beat
+- S385 | 598.33-599.88 | drawn | "Whether or not Alice is" | same scene, new angle: push-in of the same beat
+- S386 | 599.88-601.25 | drawn | "a spy, that's a serious" | same scene, new angle: reaction of the same beat
+- S387 | 601.25-602.59 | drawn | "conflict of interest," | Scale tipped, "conflict of interest" stamp
+- S388 | 602.59-603.96 | drawn | "and it exposes how much" | same scene, new angle: wide of the same beat
+- S389 | 603.96-605.29 | drawn | "America's chip controls" | same scene, new angle: medium of the same beat
+- S390 | 605.29-607.20 | drawn | "depend on trusting one company." | One tiny company holding up the whole map
 
 ## P38 (BAR) 607.6s-621.1s
-- S391 | 607.65-608.82 | todo | "Maybe it was a honey trap." | Back in the bar at midnight: Alice silhouette lit pink. Maybe a honey trap
-- S392 | 609.13-610.05 | todo | "Maybe it was a" | same scene, new angle: close-up of the same beat
-- S393 | 610.05-611.86 | todo | "messy affair sitting right next to a" | Split: affair card vs smuggling crates sitting side by side
-- S394 | 611.86-613.77 | todo | "smuggling operation. Right now," | same scene, new angle: insert/detail of the same beat
-- S395 | 613.77-615.11 | todo | "the public doesn't know." | Question mark fades the room to dark
-- S396 | 615.44-616.73 | todo | "The investigations are" | same scene, new angle: low angle of the same beat
-- S397 | 616.73-618.78 | todo | "still unfolding, and I'll keep covering them." | Investigation boards, spinning case files
-- S398 | 619.16-621.06 | todo | "Subscribe, and I'll see you in the next one." | End card: Subscribe button + next-video silhouette. TEXT: "Subscribe"
+- S391 | 607.65-608.82 | drawn | "Maybe it was a honey trap." | Back in the bar at midnight: Alice silhouette lit pink. Maybe a honey trap
+- S392 | 609.13-610.05 | drawn | "Maybe it was a" | same scene, new angle: close-up of the same beat
+- S393 | 610.05-611.86 | drawn | "messy affair sitting right next to a" | Split: affair card vs smuggling crates sitting side by side
+- S394 | 611.86-613.77 | drawn | "smuggling operation. Right now," | same scene, new angle: insert/detail of the same beat
+- S395 | 613.77-615.11 | drawn | "the public doesn't know." | Question mark fades the room to dark
+- S396 | 615.44-616.73 | drawn | "The investigations are" | same scene, new angle: low angle of the same beat
+- S397 | 616.73-618.78 | drawn | "still unfolding, and I'll keep covering them." | Investigation boards, spinning case files
+- S398 | 619.16-621.06 | drawn | "Subscribe, and I'll see you in the next one." | End card: Subscribe button + next-video silhouette. TEXT: "Subscribe"

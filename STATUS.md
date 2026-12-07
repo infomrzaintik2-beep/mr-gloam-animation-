@@ -58,5 +58,7 @@ Not pushed because the repo is public. Ask for the rar if that episode is needed
 
 - S078-S270 drawn (`shots/scenes_b.tsx` = S078-S173, `shots/scenes_c.tsx` = S176-S270). Contact sheets of unique scenes: `renders/board_scenes_1..5.jpg`. Captions keep claims attributed ("reportedly", outlet names). Polish later: caption bar covers some labels (S187, S170), stairs shots plain.
 
+- S271-S398 drawn (`shots/scenes_d.tsx`, registered in `scenes_index.ts`; variants automatic). All 398 shots now drawn. Type-check OK; stills S273/S347/S398 rendered without errors. Captions stay attributed ("reportedly", "unproven", "one possibility, not a finding"). Polish later: S347/S391 text sizes, S296 blindfold is plain, caption bar may cover small labels.
+
 ## Next action
-Write `scenes_d.tsx` for S271-S398 (read shots.md notes, one scene per non-variant shot; end card S398 "Subscribe"), add to `scenes_index.ts`, render board, mark drawn, push. Then: render the full film (`./render.sh JensenSpyTrap out/jensen.mp4`, long: use background + poll) and review motion. Do not ask the user for permission (HANDOFF rule).
+Render the full film in background (`./render.sh JensenSpyTrap out/jensen.mp4`, long: use nohup + poll, 1 CPU core), then review motion and fix the polish items above. Then mix voice.mp3 (-14 LUFS) for the final mp4. Do not ask the user for permission (HANDOFF rule).
