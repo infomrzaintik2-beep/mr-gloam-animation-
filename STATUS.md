@@ -56,5 +56,7 @@ Not pushed because the repo is public. Ask for the rar if that episode is needed
 - HOW TO ADD SHOTS: add a scene `S###: W(World, caption, sub)` for each NON-variant shot in a new `scenes_b.tsx`, spread it into `SCENES` in `scenes_index.ts`, update `HAND` set size in `shots/index.ts` only for hand-drawn ones (S001-S038). Variants ("same scene, new angle") are automatic.
 - Polish later: S051 race figures small; S066 label overlap.
 
+- S078-S270 drawn (`shots/scenes_b.tsx` = S078-S173, `shots/scenes_c.tsx` = S176-S270). Contact sheets of unique scenes: `renders/board_scenes_1..5.jpg`. Captions keep claims attributed ("reportedly", outlet names). Polish later: caption bar covers some labels (S187, S170), stairs shots plain.
+
 ## Next action
-Write `scenes_b.tsx` for P11 onward (S078-...): read shots.md notes, one scene per non-variant shot. Do not ask the user for permission (HANDOFF rule). Push after each batch.
+Write `scenes_d.tsx` for S271-S398 (read shots.md notes, one scene per non-variant shot; end card S398 "Subscribe"), add to `scenes_index.ts`, render board, mark drawn, push. Then: render the full film (`./render.sh JensenSpyTrap out/jensen.mp4`, long: use background + poll) and review motion. Do not ask the user for permission (HANDOFF rule).
