@@ -41,5 +41,9 @@ Not pushed because the repo is public. Ask for the rar if that episode is needed
 - Finished shots go in `studio/src/episodes/jensen-spy-trap/shots/S###.tsx` and are registered in `shots/index.ts` (DRAWN map).
 - Push uses a token only via `git -c http.extraheader=...`; the token is never stored in the repo or remote URL.
 
+## Shots drawn (8 Dec 2026)
+- BAR set: `studio/src/jensen/BarSet.tsx` (BarBack window/neon/clock, BarTable, BarGuests). S001 drawn (`renders/S001_v1.png`), waiting for user's look.
+- Still check: `cd studio && npx remotion still src/index.ts JensenSpyTrap out/x.png --frame=<global frame>` (+ browser flags as in render.sh).
+
 ## Next action
-Build the BAR set (`studio/src/jensen/BarSet.tsx`) and shot S001, check a still, then S002...
+Show S001 still to the user. Then S002-S009 (same BAR set, new angles; Jensen's entry is S016). Push after every shot.

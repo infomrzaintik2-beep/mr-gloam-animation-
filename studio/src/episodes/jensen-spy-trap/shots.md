@@ -7,7 +7,7 @@ Sets: BAR, CHIPS, MAP, MONEY, OFFICE, TRAVEL, SINGAPORE, MALAYSIA, NEWS, WHITEHO
 Regenerate (keeps statuses): `python3 tools/make_shots.py`.
 
 ## P01 (BAR) 0.0s-15.5s
-- S001 | 0.00-0.78 | todo | "It's June" | Night, Taipei skyline through the window, neon sign. Small bar, group of suits round a table drinking whiskey (AI-industry crowd, faces neutral). TEXT: "Taipei, June 2024" + clock past midnight
+- S001 | 0.00-0.78 | drawn | "It's June" | Night, Taipei skyline through the window, neon sign. Small bar, group of suits round a table drinking whiskey (AI-industry crowd, faces neutral). TEXT: "Taipei, June 2024" + clock past midnight
 - S002 | 0.78-1.92 | todo | "2024," | same scene, new angle: medium of the same beat
 - S003 | 1.92-4.25 | todo | "well past midnight in Taipei, Taiwan." | same scene, new angle: close-up of the same beat
 - S004 | 4.72-6.47 | todo | "A group of big names from the AI" | Table wide: five generic men and women, glasses of whiskey, one woman (Alice, neutral face, only a silhouette-level design) in the middle
